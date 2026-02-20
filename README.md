@@ -1,0 +1,1 @@
+# geflux-bi-capture-table-policy
